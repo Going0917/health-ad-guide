@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>健康食品赛道｜客户投放指引 — 2026年3月17日更新</title>
+<style>
+  :root {
+    --primary: #1a73e8;
+    --primary-light: #e8f0fe;
+    --accent: #ea4335;
+    --accent-light: #fce8e6;
+    --success: #34a853;
+    --success-light: #e6f4ea;
+    --warning: #f9ab00;
+    --warning-light: #fef7e0;
+    --dark: #202124;
+    --gray: #5f6368;
+    --light-gray: #dadce0;
+    --bg: #f8f9fa;
+    --white: #ffffff;
+    --shadow: 0 1px 3px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.08);
+    --shadow-lg: 0 4px 16px rgba(0,0,0,.12);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif; background: var(--bg); color: var(--dark); line-height: 1.7; }
+  .container { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+
+  /* Header */
+  .header { background: linear-gradient(135deg, #1a73e8, #4285f4, #669df6); color: #fff; border-radius: 16px; padding: 32px; margin-bottom: 24px; box-shadow: var(--shadow-lg); position: relative; overflow: hidden; }
+  .header::after { content: ''; position: absolute; top: -40%; right: -10%; width: 300px; height: 300px; background: rgba(255,255,255,.08); border-radius: 50%; }
+  .header h1 { font-size: 26px; font-weight: 700; margin-bottom: 8px; position: relative; z-index: 1; }
+  .header .subtitle { font-size: 14px; opacity: .85; position: relative; z-index: 1; }
+  .header .update-date { display: inline-block; background: rgba(255,255,255,.2); border-radius: 20px; padding: 4px 16px; font-size: 13px; margin-top: 12px; position: relative; z-index: 1; }
+
+  /* NEW能力上线 滚动展示区 */
+  .new-section { margin-bottom: 28px; }
+  .new-section .section-title { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; font-size: 20px; font-weight: 700; color: var(--accent); }
+  .new-section .section-title .badge { background: var(--accent); color: #fff; font-size: 11px; padding: 2px 10px; border-radius: 10px; font-weight: 600; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .6; } }
+
+  .new-cards { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  .new-card { background: var(--white); border-radius: 12px; padding: 20px 24px; box-shadow: var(--shadow); border-left: 4px solid var(--accent); transition: transform .2s, box-shadow .2s; }
+  .new-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+  .new-card .card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; }
+  .new-card .card-title { font-size: 16px; font-weight: 700; color: var(--dark); }
+  .new-card .card-tag { font-size: 11px; padding: 2px 10px; border-radius: 10px; font-weight: 600; white-space: nowrap; }
+  .tag-new { background: var(--accent-light); color: var(--accent); }
+  .tag-hot { background: var(--warning-light); color: #e37400; }
+  .tag-active { background: var(--success-light); color: var(--success); }
+  .tag-gray { background: #f1f3f4; color: var(--gray); }
+  .new-card .card-date { font-size: 12px; color: var(--gray); margin-bottom: 8px; }
+  .new-card .card-desc { font-size: 14px; color: var(--gray); line-height: 1.8; }
+  .new-card .card-desc strong { color: var(--dark); }
+  .new-card .card-highlight { background: var(--warning-light); border-radius: 8px; padding: 10px 14px; margin-top: 10px; font-size: 13px; color: #5f4b00; }
+  .new-card .card-highlight strong { color: #e37400; }
+
+  /* 扶持政策区 */
+  .support-section { margin-bottom: 28px; }
+  .support-section .section-title { font-size: 20px; font-weight: 700; color: var(--success); display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+  .support-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  @media (max-width: 640px) { .support-grid { grid-template-columns: 1fr; } }
+  .support-card { background: var(--white); border-radius: 12px; padding: 18px 20px; box-shadow: var(--shadow); border-top: 3px solid var(--success); }
+  .support-card .s-title { font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+  .support-card .s-meta { font-size: 12px; color: var(--gray); margin-bottom: 8px; }
+  .support-card .s-desc { font-size: 13px; color: var(--gray); line-height: 1.7; }
+  .support-card .s-desc strong { color: var(--dark); }
+  .expired-badge { background: #f1f3f4; color: #80868b; text-decoration: line-through; font-size: 11px; padding: 2px 8px; border-radius: 8px; margin-left: 6px; }
+  .countdown { display: inline-block; background: var(--accent-light); color: var(--accent); font-size: 11px; padding: 2px 8px; border-radius: 8px; font-weight: 600; margin-left: 4px; }
+
+  /* 产品能力 */
+  .product-section { margin-bottom: 28px; }
+  .product-section .section-title { font-size: 20px; font-weight: 700; color: var(--primary); display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+  .product-table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--white); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
+  .product-table thead th { background: var(--primary); color: #fff; padding: 12px 16px; font-size: 13px; text-align: left; font-weight: 600; }
+  .product-table tbody td { padding: 12px 16px; font-size: 13px; border-bottom: 1px solid var(--light-gray); vertical-align: top; }
+  .product-table tbody tr:last-child td { border-bottom: none; }
+  .product-table tbody tr:hover { background: var(--primary-light); }
+
+  /* 小店经营 */
+  .store-section { margin-bottom: 28px; }
+  .store-section .section-title { font-size: 20px; font-weight: 700; color: #8430ce; display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+  .store-rules { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  .store-rule { background: var(--white); border-radius: 10px; padding: 14px 18px; box-shadow: var(--shadow); display: flex; align-items: flex-start; gap: 12px; }
+  .store-rule .rule-icon { width: 36px; height: 36px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+  .store-rule .rule-content { flex: 1; }
+  .store-rule .rule-title { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+  .store-rule .rule-desc { font-size: 13px; color: var(--gray); line-height: 1.7; }
+
+  /* 过期内容 */
+  .expired-section { margin-bottom: 28px; }
+  .expired-section .section-title { font-size: 18px; font-weight: 700; color: #80868b; display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+  .expired-card { background: #f8f9fa; border-radius: 10px; padding: 16px 20px; border: 1px dashed #dadce0; }
+  .expired-card .e-title { font-size: 14px; font-weight: 600; color: #80868b; text-decoration: line-through; }
+  .expired-card .e-desc { font-size: 13px; color: #9aa0a6; margin-top: 4px; }
+
+  /* 速览表 */
+  .overview-table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--white); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); margin-bottom: 28px; }
+  .overview-table thead th { background: #37474f; color: #fff; padding: 10px 14px; font-size: 13px; text-align: center; font-weight: 600; }
+  .overview-table thead th:first-child { text-align: center; }
+  .overview-table thead th:nth-child(2) { text-align: left; }
+  .overview-table thead th:nth-child(3) { text-align: left; }
+  .overview-table tbody td { padding: 10px 14px; font-size: 13px; border-bottom: 1px solid var(--light-gray); vertical-align: middle; }
+  .overview-table tbody td:first-child { text-align: center; }
+  .overview-table tbody tr:last-child td { border-bottom: none; }
+
+  /* Footer */
+  .footer { text-align: center; padding: 20px; color: var(--gray); font-size: 12px; border-top: 1px solid var(--light-gray); margin-top: 16px; }
+
+  /* 数据指标卡 */
+  .data-kpi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 12px; }
+  @media (max-width: 640px) { .data-kpi { grid-template-columns: 1fr; } }
+  .kpi-card { background: linear-gradient(135deg, #fff8e1, #fff3e0); border-radius: 10px; padding: 14px; text-align: center; }
+  .kpi-card .kpi-value { font-size: 22px; font-weight: 800; color: #e65100; }
+  .kpi-card .kpi-label { font-size: 12px; color: var(--gray); margin-top: 4px; }
+
+  .priority-star { color: #f9ab00; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- Header -->
+  <div class="header">
+    <h1>🏥 健康食品赛道 ｜ 客户投放指引</h1>
+    <div class="subtitle">新能力 & 扶持政策速览 · 面向客户同步</div>
+    <div class="update-date">📅 更新日期：2026年3月17日</div>
+  </div>
+
+  <!-- 本周重点速览 -->
+  <table class="overview-table">
+    <thead>
+      <tr>
+        <th style="width:80px">优先级</th>
+        <th style="width:120px">模块</th>
+        <th>关键信息</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="priority-star">⭐⭐⭐</span></td>
+        <td><strong>新能力上线</strong></td>
+        <td>小店艾米「直播快推」全量开放（3.10），直播起量利器，无需开白</td>
+      </tr>
+      <tr>
+        <td><span class="priority-star">⭐⭐⭐</span></td>
+        <td><strong>流量扶持</strong></td>
+        <td>PCAD春节后流量扶持（2.26～3.31）进行中，食品饮料撬动比 6.32，基建力度越大扶持越多</td>
+      </tr>
+      <tr>
+        <td><span class="priority-star">⭐⭐⭐</span></td>
+        <td><strong>小店经营</strong></td>
+        <td>好店低质商品限流本周执行 + 多项新规更新 + 虚假宣传功效专项治理</td>
+      </tr>
+      <tr>
+        <td><span class="priority-star">⭐⭐</span></td>
+        <td><strong>广告产品</strong></td>
+        <td>全域通KOC短视频加热灰度放量 + 智投AIGC商品表达（需开白）</td>
+      </tr>
+      <tr>
+        <td><span class="priority-star">⭐⭐</span></td>
+        <td><strong>经营工具</strong></td>
+        <td>商品趋势机会洞察工具（选品Agent）食饮行业验收中，即将上线</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- 🔥 新能力上线滚动展示区 -->
+  <div class="new-section">
+    <div class="section-title">
+      🔥 新能力上线
+      <span class="badge">近1个月</span>
+    </div>
+
+    <div class="new-cards">
+
+      <!-- 直播快推 -->
+      <div class="new-card">
+        <div class="card-header">
+          <div class="card-title">🚀 小店艾米「直播快推」全量开放</div>
+          <span class="card-tag tag-new">🆕 3月10日上线</span>
+        </div>
+        <div class="card-date">适用场景：小店单链路智投-视频号直播 ＆ 推直播间</div>
+        <div class="card-desc">
+          当小店艾米项目遇到<strong>起量/跑量困难</strong>时，广告主可为项目单独指定一笔预算，交给系统<strong>激进探索</strong>，提升项目的起量和跑量速度。<br>
+          <strong>已全量开放，无需开白</strong>，拥有小店艾米权限的客户即可使用。
+        </div>
+        <div class="card-highlight">
+          <strong>💡 操作方式：</strong>新建项目 → 项目设置 → 开启直播快推按钮 → 设置直播快推预算
+        </div>
+      </div>
+
+      <!-- PCAD扶持激励数据 -->
+      <div class="new-card">
+        <div class="card-header">
+          <div class="card-title">📊 PCAD扶持激励最新进展</div>
+          <span class="card-tag tag-hot">🔥 持续进行中</span>
+        </div>
+        <div class="card-date">截至3月15日 · 食品饮料赛道数据</div>
+        <div class="card-desc">
+          PCAD春节后流量扶持政策效果显著，食品饮料赛道表现如下：
+        </div>
+        <div class="data-kpi">
+          <div class="kpi-card">
+            <div class="kpi-value">6.46万</div>
+            <div class="kpi-label">扶持成本</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">40.81万</div>
+            <div class="kpi-label">扶持消耗</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">6.32</div>
+            <div class="kpi-label">撬动比</div>
+          </div>
+        </div>
+        <div class="card-highlight">
+          <strong>💡 建议：</strong>增加PCAD投放基建力度——基建力度越大，获得的扶持越多。扶持截止 3.31，剩余约2周。
+        </div>
+      </div>
+
+      <!-- 小店三率治理 -->
+      <div class="new-card">
+        <div class="card-header">
+          <div class="card-title">⚠️ 小店三率治理——好店低质商品限流</div>
+          <span class="card-tag tag-new">📢 本周执行</span>
+        </div>
+        <div class="card-date">3月16日信息更新</div>
+        <div class="card-desc">
+          平台将对<strong>「好店+低质商品」</strong>组合实施限流措施。即使店铺体验分达标（好店），如果商品本身被判定为低质（差评率高、品退率高等），也可能<strong>被限制广告投放流量</strong>。<br>
+          请各位客户关注商品品质，降低差评、品退风险。
+        </div>
+        <div class="card-highlight">
+          <strong>💡 应对建议：</strong>① 检查在投商品差评率/品退率是否达标；② 遇到异常订单影响体验分，及时通过商家投诉中心申诉剔除。
+        </div>
+      </div>
+
+      <!-- 相似模型优化 -->
+      <div class="new-card">
+        <div class="card-header">
+          <div class="card-title">🖼 相似模型优化进度</div>
+          <span class="card-tag tag-gray">优化中</span>
+        </div>
+        <div class="card-date">3月16日信息更新</div>
+        <div class="card-desc">
+          相似模型图片素材已完成调整优化；<strong>视频素材优化待排期</strong>。模型优化旨在提升广告投放匹配精度，降低无效曝光。
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ✅ 扶持政策区 -->
+  <div class="support-section">
+    <div class="section-title">✅ 当前有效扶持政策</div>
+    <div class="support-grid">
+
+      <div class="support-card">
+        <div class="s-title">PCAD春节后流量扶持 <span class="countdown">剩余~2周</span></div>
+        <div class="s-meta">2026.2.26 ～ 2026.3.31 · 无需提报，自动生效</div>
+        <div class="s-desc">
+          <strong>ADQ一转扶持：</strong>以商品粒度提供eCPM扶持，目标每个小店商品每天在PCAD至少1个转化<br>
+          <strong>小店核心人群扶持：</strong>以广告位粒度提供eCPM扶持，提升小店核心人群下广告曝光渗透率<br>
+          <em>两类扶持同时生效</em>
+        </div>
+      </div>
+
+      <div class="support-card">
+        <div class="s-title">AIGC腾飞扶持</div>
+        <div class="s-meta">全量自动生效 · 长期有效</div>
+        <div class="s-desc">
+          使用AIGC创意素材投放时，系统自动提供竞价环节的<strong>eCPM扶持</strong>（腾飞加权），提升广告竞争力。
+        </div>
+      </div>
+
+      <div class="support-card">
+        <div class="s-title">新直播间助推</div>
+        <div class="s-meta">长期有效 · 自动触发</div>
+        <div class="s-desc">
+          新开播直播间在冷启动期内，系统提供流量扶持，帮助快速度过冷启动。
+        </div>
+      </div>
+
+      <div class="support-card">
+        <div class="s-title">PCAD流量腾飞 & 微信流量腾飞</div>
+        <div class="s-meta">长期有效 · 自动扶持</div>
+        <div class="s-desc">
+          符合条件的广告在PCAD/微信版位获得<strong>竞价加权扶持</strong>，无需额外操作。
+        </div>
+      </div>
+
+      <div class="support-card">
+        <div class="s-title">分人群出价</div>
+        <div class="s-meta">长期有效</div>
+        <div class="s-desc">
+          针对不同人群标签设置差异化出价，实现精细化投放，提升转化效率和ROI。
+        </div>
+      </div>
+
+      <div class="support-card">
+        <div class="s-title">朋友圈小店直播 × 品牌简介页</div>
+        <div class="s-meta">已结束扶持期 · 效果已验证</div>
+        <div class="s-desc">
+          品牌简介页 CTR+38%，CPM+175%。建议客户继续使用品牌简介页投放，<strong>名称建议与视频号昵称做差异化</strong>。
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 📦 广告产品能力更新 -->
+  <div class="product-section">
+    <div class="section-title">📦 广告产品能力更新</div>
+    <table class="product-table">
+      <thead>
+        <tr>
+          <th style="width:200px">功能</th>
+          <th>说明</th>
+          <th style="width:100px">状态</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>直播快推</strong>（智投）</td>
+          <td>起量/跑量困难时，为项目指定预算激进探索。适用小店单链路智投-视频号直播 & 推直播间</td>
+          <td><span class="card-tag tag-new">已全量</span></td>
+        </tr>
+        <tr>
+          <td><strong>全域通KOC短视频加热</strong></td>
+          <td>支持多个KOC短视频加热，<strong>不转化不扣费</strong>保障ROI。历史ADQ测试过的客户可同步尝试全域通</td>
+          <td><span class="card-tag tag-hot">灰度放量</span></td>
+        </tr>
+        <tr>
+          <td><strong>直播推广自定义指标增加曝光数据</strong></td>
+          <td>新增"曝光"可选字段，方便广告主对齐内外数据</td>
+          <td><span class="card-tag tag-gray">灰度中</span></td>
+        </tr>
+        <tr>
+          <td><strong>店铺推广接入店铺治理字段</strong></td>
+          <td>新增接入"店铺治理"字段（高价店铺/低质新店/低质店铺），配合广告三率目标达成</td>
+          <td><span class="card-tag tag-gray">灰度中</span></td>
+        </tr>
+        <tr>
+          <td><strong>智投AIGC商品表达编创</strong></td>
+          <td>AI自动生成商品表达创意，提升素材产出效率</td>
+          <td><span class="card-tag tag-gray">需开白</span></td>
+        </tr>
+        <tr>
+          <td><strong>商品趋势机会洞察工具</strong></td>
+          <td>输入类目获取热门赛道参考、选品建议、竞品拆解。食饮行业验收中</td>
+          <td><span class="card-tag tag-active">即将上线</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 🏪 小店经营规范 -->
+  <div class="store-section">
+    <div class="section-title">🏪 小店经营重要提醒</div>
+    <div class="store-rules">
+
+      <div class="store-rule">
+        <div class="rule-icon" style="background: #fce8e6;">🚨</div>
+        <div class="rule-content">
+          <div class="rule-title">「虚假宣传商品功效」专项治理</div>
+          <div class="rule-desc">严格治理商品宣传中虚构或夸大功效行为。健康食品赛道客户需特别注意，<strong>不得宣传医疗术语和虚假功效</strong>，违规将被封禁处理。</div>
+        </div>
+      </div>
+
+      <div class="store-rule">
+        <div class="rule-icon" style="background: #fef7e0;">⚠️</div>
+        <div class="rule-content">
+          <div class="rule-title">好店低质商品限流（本周执行）</div>
+          <div class="rule-desc">即使店铺体验分达标（好店），低质商品仍可能被限制广告流量。请关注在投商品的差评率、品退率指标。</div>
+        </div>
+      </div>
+
+      <div class="store-rule">
+        <div class="rule-icon" style="background: #e6f4ea;">✅</div>
+        <div class="rule-content">
+          <div class="rule-title">异常订单申诉机制</div>
+          <div class="rule-desc">遇到用户异常下单、异常售后、异常评价等，可通过<strong>商家投诉中心</strong>发起申诉。核实成立后，可剔除店铺体验分中相关指标的考核数据。</div>
+        </div>
+      </div>
+
+      <div class="store-rule">
+        <div class="rule-icon" style="background: #e8f0fe;">📋</div>
+        <div class="rule-content">
+          <div class="rule-title">「商家给平台开票」管理规则（3月5日已生效）</div>
+          <div class="rule-desc">商家获平台推广服务费需开增值税发票。每月8号推送账单，仅接收电子发票。超时未开票将预留货款、扣保证金。</div>
+        </div>
+      </div>
+
+      <div class="store-rule">
+        <div class="rule-icon" style="background: #f3e8fd;">📢</div>
+        <div class="rule-content">
+          <div class="rule-title">无货源店铺/混淆信息/发货管理等新规</div>
+          <div class="rule-desc">微信小店近期更新了多项经营规则，涵盖商品评价、店铺体验分、洗护用品/美妆护肤/运动户外类目管理等。请各位客户务必关注新规变化，确保合规经营。</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ⏰ 已过期内容提醒 -->
+  <div class="expired-section">
+    <div class="section-title">⏰ 已过期内容（建议从指南中移除）</div>
+    <div class="expired-card">
+      <div class="e-title">双旦营销季（12月13日 - 12月31日）<span class="expired-badge">已过期</span></div>
+      <div class="e-desc">该营销活动已于2025年12月31日结束。《爆量投放指南》中相关章节建议标注为历史参考或移除，避免客户误解。</div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    本指引由运营团队整理，更新于 2026年3月17日 · 如有疑问请联系对接运营同学<br>
+    <em>适用赛道：膳食营养 / 海外保健食品 · 信息来源：行业扶持&新能力信息更新、周一信息早知道、26年健康赛道爆量投放指南</em>
+  </div>
+
+</div>
+</body>
+</html>
